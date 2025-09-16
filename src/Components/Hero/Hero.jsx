@@ -1,5 +1,6 @@
 import React from 'react'
 import './Hero.css'
+import { Link } from "react-router-dom";
 import heroVideo from '../../assets/bgvideo.mp4'
 
 const Hero = () => {
@@ -11,7 +12,8 @@ const Hero = () => {
       <div className="hero-overlay-box">
         <h2>ADMISSIONS ARE OPEN</h2>
         <p>Become a VITian Today!</p>
-        <button className="overlay-btn">GET STARTED</button>
+        <Link to="/admissions"><button className="overlay-btn">GET STARTED</button></Link>
+        
       </div>
       
       {/* Bottom action buttons */}
